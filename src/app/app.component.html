@@ -1,15 +1,31 @@
-<div class="main-container">
-  <header class="header">
-    <app-nav-bar></app-nav-bar> </header>
+<div class="app-container">
+  <app-navbar></app-navbar>
 
-  <aside class="sidebar">
-    <p>Sidebar</p>
-  </aside>
+  <mat-sidenav-container class="sidenav-container">
+    <mat-sidenav mode="side" opened class="sidenav">
+      <mat-nav-list>
+        <a mat-list-item href="#">
+          <mat-icon matListItemIcon>dashboard</mat-icon>
+          <span matListItemTitle>Dashboard</span>
+        </a>
+        <a mat-list-item href="#">
+          <mat-icon matListItemIcon>people</mat-icon>
+          <span matListItemTitle>Usuarios</span>
+        </a>
+        <a mat-list-item href="#">
+          <mat-icon matListItemIcon>settings</mat-icon>
+          <span matListItemTitle>Configuración</span>
+        </a>
+      </mat-nav-list>
+    </mat-sidenav>
 
-  <main class="content">
-    <router-outlet></router-outlet> </main>
-
-  <footer class="footer">
-    <p>Footer © 2026</p>
-  </footer>
+    <mat-sidenav-content class="content">
+      <main class="main-content">
+        <router-outlet></router-outlet>
+      </main>
+      <footer class="footer">
+        <p>ERP System © 2026</p>
+      </footer>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
 </div>
